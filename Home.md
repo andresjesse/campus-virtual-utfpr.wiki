@@ -1,5 +1,7 @@
 # Bem-vindo! | Welcome!
 
+## 🇧🇷️ Português (PT-BR)
+
 ## Introdução
 Este projeto materializa a reformulação e evolução estrutural do Campus Virtual V1 
 ([código](https://github.com/andresjesse/prototipo-campus-virtual) e [site](https://campus.gp.utfpr.edu.br/)). A ideia

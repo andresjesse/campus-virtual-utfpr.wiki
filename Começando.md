@@ -1,20 +1,18 @@
-# Começando no projeto
+# Preparações para iniciar o projeto
 
 > [!IMPORTANT]
 > Os comandos executados neste documento tem por referencia sistemas operacionais baseados em Linux.
 
-## Preparações para iniciar o projeto
-
-### Requisitos
+## Requisitos
 - Docker
 
-### Primeiros passos
+## Primeiros passos
 
-#### Clonar o projeto
+### Clonar o projeto
 
 Clone o projeto para uma pasta local.
 
-#### Preencher o arquivo `.env`
+### Preencher o arquivo `.env`
 
 Uma cópia do arquivo `.env` está localizada dentro do diretório `/frontend`. Para criar uma cópia para o seu projeto, execute (dentro da pasta mencionada):
 ```
@@ -26,14 +24,14 @@ Em seguida, altere os dados conforme necessidade.
 > [!TIP]
 > Existe um aviso dentro de `.env.example` para manter os dados do `.env` sincronizados com `src/config/branding.ts`. Isso é importante para manter as configurações da aplicação que tangenciam a interface de usuários sempre corretas e atualizadas.
 
-### Alterar configurações de estilo (opcional)
+## Alterar configurações de estilo (opcional)
 
 As configurações de estilo da aplicação se encontram em `src/config/branding.ts`. Para alterá-las, basta modificar os dados dentro deste arquivo.
 
 > [!NOTE]
 > Os dados do arquivo `.env` dizem respeito aos metadados e outras informações de "alto nível" dentro da página web. O arquivo de estilos apresenta configurações que alteram os componentes e o tema padrão do Mantine (biblioteca de UI adotado no projeto).
 
-### Subir a aplicação
+## Subir a aplicação
 
 Com as configurações preliminares ajustadas, é hora de subir a aplicação. Para isso, execute:
 
@@ -48,14 +46,14 @@ Este comando:
 
 Com a aplicação de pé, o pocketbase exige um superusuário para que o backend seja gerenciado. Existem duas alternativas para criar este usuário especial:
 
-#### Executando o comando via CLI
+### Executando o comando via CLI
 
 É possível executar um comando para criar o usuário diretamente no contêiner do backend:
 ```
 docker exec -it backend /pb/pocketbase superuser upsert $EMAIL $SENHA
 ```
 
-#### Acessando a UI do pocketbase no navegador
+### Acessando a UI do pocketbase no navegador
 
 Também existe a possibilidade de realizar a criação pela UI do próprio pocketbase ao acessar o link disponibilizado quando o sistema é iniciado e ainda não existe um superusuário:
 

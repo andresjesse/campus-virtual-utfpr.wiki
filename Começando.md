@@ -31,7 +31,7 @@ As configurações operacionais e de estilo da aplicação se encontram em `src/
 > [!NOTE]
 > Os dados do arquivo `.env` dizem respeito aos metadados e outras informações de "alto nível" dentro da página web. O arquivo de estilos apresenta configurações que alteram os componentes e o tema padrão do Mantine (biblioteca de UI adotado no projeto).
 
-## Subindo a aplicação
+# Subindo a aplicação
 
 Com as configurações preliminares ajustadas, é hora de subir a aplicação. Para isso, execute:
 
@@ -46,22 +46,22 @@ Este comando:
 
 Com a aplicação de pé, o pocketbase exige um superusuário para que o backend seja gerenciado. Existem duas alternativas para criar este usuário especial.
 
-### Criando o superusuário do PocketBase
+## Criando o superusuário do PocketBase
 
-#### Via CLI
+### Via CLI
 
 É possível executar um comando para criar o usuário diretamente no contêiner do backend:
 ```
 docker exec -it backend /pb/pocketbase superuser upsert $EMAIL $SENHA
 ```
 
-#### Via UI do pocketbase no navegador
+### Via UI do pocketbase no navegador
 
 Também existe a possibilidade de realizar a criação pela UI do próprio pocketbase ao acessar o link disponibilizado quando o sistema é iniciado e ainda não existe um superusuário:
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/d9d6b403-d5e1-4b87-84c2-b362b37258e7" />
 
-### Migrations
+## Migrations
 
 As _snapshots_ do banco de dados são aplicados automaticamente assim que o sistema é iniciado.
 Caso isto não ocorra, entre no contêiner do backend, navegue até a pasta `/pb` e execute o 
@@ -70,6 +70,8 @@ seguinte comando:
 ```bash
 ./pocketbase migrate up
 ```
+
+## Acessando o painel de gerenciamento do PocketBase
 
 O painel de gerenciamento fica em:
 `http://0.0.0.0:8080/_/`

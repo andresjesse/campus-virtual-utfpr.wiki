@@ -48,14 +48,14 @@ Com a aplicação de pé, o pocketbase exige um superusuário para que o backend
 
 ### Criando o superusuário do PocketBase
 
-#### Executando o comando via CLI
+#### Via CLI
 
 É possível executar um comando para criar o usuário diretamente no contêiner do backend:
 ```
 docker exec -it backend /pb/pocketbase superuser upsert $EMAIL $SENHA
 ```
 
-#### Acessando a UI do pocketbase no navegador
+#### Via UI do pocketbase no navegador
 
 Também existe a possibilidade de realizar a criação pela UI do próprio pocketbase ao acessar o link disponibilizado quando o sistema é iniciado e ainda não existe um superusuário:
 

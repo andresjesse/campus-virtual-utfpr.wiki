@@ -61,6 +61,16 @@ Também existe a possibilidade de realizar a criação pela UI do próprio pocke
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/d9d6b403-d5e1-4b87-84c2-b362b37258e7" />
 
+### Migrations
+
+As _snapshots_ do banco de dados são aplicados automaticamente assim que o sistema é iniciado.
+Caso isto não ocorra, entre no contêiner do backend, navegue até a pasta `/pb` e execute o 
+seguinte comando:
+
+```bash
+./pocketbase migrate up
+```
+
 O painel de gerenciamento fica em:
 `http://0.0.0.0:8080/_/`
 

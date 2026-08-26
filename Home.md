@@ -1,6 +1,6 @@
 # Bem-vindo! | Welcome!
 
-# 🇧🇷️ Português (PT-BR)
+# 🇧🇷️ Português
 
 ## Introdução
 Este projeto materializa a reformulação e evolução estrutural do Campus Virtual V1 
@@ -21,7 +21,7 @@ Para testes e controle de qualidade de código:
 - React Testing Library
 - Playwright
 
-# 🇺🇸️ English (EN-US)
+# 🇺🇸️ English
 
 ## Introduction
 This project brings to life the structural redesign and evolution of the Virtual Campus V1 

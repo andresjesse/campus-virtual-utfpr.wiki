@@ -24,7 +24,7 @@ Em seguida, altere os dados conforme necessidade.
 > [!TIP]
 > Existe um aviso dentro de `.env.example` para manter os dados do `.env` sincronizados com `src/config/branding.ts`. Isso é importante para manter as configurações da aplicação que tangenciam a interface de usuários sempre corretas e atualizadas.
 
-## Alterar configurações de estilo (opcional)
+### Alterar configurações de estilo (opcional)
 
 As configurações de estilo da aplicação se encontram em `src/config/branding.ts`. Para alterá-las, basta modificar os dados dentro deste arquivo.
 
@@ -44,16 +44,18 @@ Este comando:
 - Aplica os snapshots e migrations;
 - Expõe o frontend na porta `3000` e o backend nas portas `8080` e `8090`;
 
-Com a aplicação de pé, o pocketbase exige um superusuário para que o backend seja gerenciado. Existem duas alternativas para criar este usuário especial:
+Com a aplicação de pé, o pocketbase exige um superusuário para que o backend seja gerenciado. Existem duas alternativas para criar este usuário especial.
 
-### Executando o comando via CLI
+### Criando o superusuário do PocketBase
+
+#### Executando o comando via CLI
 
 É possível executar um comando para criar o usuário diretamente no contêiner do backend:
 ```
 docker exec -it backend /pb/pocketbase superuser upsert $EMAIL $SENHA
 ```
 
-### Acessando a UI do pocketbase no navegador
+#### Acessando a UI do pocketbase no navegador
 
 Também existe a possibilidade de realizar a criação pela UI do próprio pocketbase ao acessar o link disponibilizado quando o sistema é iniciado e ainda não existe um superusuário:
 

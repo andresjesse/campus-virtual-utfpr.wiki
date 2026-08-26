@@ -8,11 +8,11 @@
 
 ## Primeiros passos
 
-### Clonar o projeto
+### Clonando o projeto
 
 Clone o projeto para uma pasta local.
 
-### Preencher o arquivo `.env`
+### Preenchendo o arquivo `.env`
 
 Uma cópia do arquivo `.env` está localizada dentro do diretório `/frontend`. Para criar uma cópia para o seu projeto, execute (dentro da pasta mencionada):
 ```
@@ -24,14 +24,14 @@ Em seguida, altere os dados conforme necessidade.
 > [!TIP]
 > Existe um aviso dentro de `.env.example` para manter os dados do `.env` sincronizados com `src/config/branding.ts`. Isso é importante para manter as configurações da aplicação que tangenciam a interface de usuários sempre corretas e atualizadas.
 
-### Alterar configurações de estilo (opcional)
+### Alterando configurações de estilo (opcional)
 
 As configurações de estilo da aplicação se encontram em `src/config/branding.ts`. Para alterá-las, basta modificar os dados dentro deste arquivo.
 
 > [!NOTE]
 > Os dados do arquivo `.env` dizem respeito aos metadados e outras informações de "alto nível" dentro da página web. O arquivo de estilos apresenta configurações que alteram os componentes e o tema padrão do Mantine (biblioteca de UI adotado no projeto).
 
-## Subir a aplicação
+## Subindo a aplicação
 
 Com as configurações preliminares ajustadas, é hora de subir a aplicação. Para isso, execute:
 
